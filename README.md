@@ -14,8 +14,8 @@ Created: 2026-11-14 · coached in Slovakia, clients worldwide
 
 ## Pricing (as of 2026-11-14)
 - Foundation — 12-week kickstart, weekly check-ins — free intro call
-- Transformation — bi-weekly calls + accountability, 3- and 6-month plans — from $199/month
-- Maintenance — monthly check-ins for graduates — $99/month
+- Transformation — bi-weekly calls + accountability, 3- and 6-month plans — from €199/month
+- Maintenance — monthly check-ins for graduates — €99/month
 
 ## Contact
 - Email: kovokilla@gmail.com
