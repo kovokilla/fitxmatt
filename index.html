@@ -3,8 +3,38 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>FitXMatt — Nutrition Coaching</title>
-<meta name="description" content="FitXMatt nutrition coaching. Sustainable habits, real results, no fad diets. Read what clients who finished their programs have to say." />
+<title>FitXMatt — Nutrition Coaching for Busy Professionals</title>
+<meta name="description" content="FitXMatt nutrition coaching for busy IT professionals. Real food, real habits, results that last — sustainable, no extreme diets." />
+<link rel="canonical" href="https://fitxmatt.com/" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://fitxmatt.com/" />
+<meta property="og:title" content="FitXMatt — Nutrition Coaching for Busy Professionals" />
+<meta property="og:description" content="Real food, real habits, results that last. Coaching for busy IT professionals — sustainable, no extreme diets." />
+<meta property="og:image" content="https://kovokilla.github.io/fitxmatt/matt-gym.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@fitxmattt" />
+<meta name="twitter:creator" content="@fitxmattt" />
+<link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+<link rel="alternate" hreflang="en" href="https://fitxmatt.com/" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "FitXMatt",
+  "url": "https://fitxmatt.com/",
+  "logo": "https://kovokilla.github.io/fitxmatt/matt-gym.jpg",
+  "sameAs": [
+    "https://instagram.com/fitxmattt"
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "kovokilla@gmail.com",
+    "telephone": "+421****8396",
+    "contactType": "customer service"
+  }
+}
+</script>
+
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -182,7 +212,28 @@
   .contact-form textarea.field { min-height: 110px; resize: vertical; }
   .contact-form .btn { width: 100%; justify-content: center; }
   .form-note { font-size: 13px; color: var(--muted); margin-top: 12px; text-align: center; }
-  @media (max-width: 820px) { .contact-grid { grid-template-columns: 1fr; } }
+
+  @media (max-width: 820px) {
+    .faq-grid, .trust-grid { grid-template-columns: 1fr; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .hero-grid { grid-template-columns: 1fr; }
+    .about-grid { grid-template-columns: 1fr; }
+  }
+
+
+  .price { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .price strong { font-family: var(--serif); font-size: 24px; }
+  .price small { font-size: 13px; }
+  .compare-note { font-size: 14px; color: var(--muted); margin-top: 22px; }
+  .faq-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  .faq-card { background: var(--cream); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; display: flex; gap: 12px; align-items: flex-start; }
+  .faq-card b { color: var(--forest); font-family: var(--serif); }
+  .faq-card p { margin: 6px 0 0; font-size: 14.5px; color: var(--muted); line-height: 1.55; }
+  .trust-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+  .trust-card { background: var(--cream); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+  .trust-card b { color: var(--forest); font-family: var(--serif); }
+  .trust-card p { margin: 8px 0 0; font-size: 14.5px; color: var(--muted); line-height: 1.55; }
+  .hero .lead.short { color: var(--muted); font-size: 18px; margin: 12px 0 0; }
 
   /* ---------- Footer ---------- */
   footer { background: var(--forest-deep); color: #cdd8cc; padding: 44px 0 30px; }
@@ -197,6 +248,19 @@
   html.js .reveal.in { opacity: 1; transform: none; }
   @media (prefers-reduced-motion: reduce) { html.js .reveal { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "FitXMatt Nutrition Coaching",
+  "url": "https://fitxmatt.com/",
+  "potentialAction": {
+    "@type": "AskAction",
+    "query": "I want to book a free intro call with FitXMatt, a nutrition coach for busy IT professionals.",
+    "target": "https://fitxmatt.com/contact"
+  }
+}
+</script>
 </head>
 <body>
 
@@ -220,7 +284,8 @@
       <div>
         <span class="eyebrow">Nutrition coaching</span>
         <h1>Real food. <em>Real habits.</em> Results that last.</h1>
-        <p class="lead">I help busy IT professionals get in better shape and lose 20 pounds in 3 months — without extreme diets or living in the gym.</p>
+        <p class="lead">I help busy IT professionals get in better shape and lose 20 pounds in 3 months — sustainable, no extreme diets.</p>
+        <p class="lead short">Built for client dinners, deadlines, and all — without living in the gym.</p>
         <div class="hero-actions">
           <a href="#contact" class="btn">Book a free intro call</a>
           <a href="#testimonials" class="btn ghost">See client results</a>
@@ -258,11 +323,12 @@
         <span class="eyebrow">About Matúš</span>
         <h2>Coaching that meets you where you are.</h2>
         <p>I help busy IT professionals get in better shape and lose 20 pounds in 3 months — without living in the gym or giving up the food you actually like.</p>
-        <p>I got into nutrition coaching because I was tired of watching smart, capable people bounce between extreme diets that never stuck. My approach is built for a busy schedule: small, sustainable changes, consistent check-ins, and zero guilt. You learn to eat in a way that fits your real life — client dinners, deadlines, and all.</p>
+        <p class="short">I got into nutrition coaching because I was tired of watching smart, capable people bounce between extreme diets that never stuck. My approach is built for a busy schedule: small, sustainable changes, consistent check-ins, and zero guilt.</p>
         <div class="creds">
           <span>Nutrition coaching</span>
           <span>Busy professionals</span>
           <span>20 lbs in 3 months</span>
+          <span>Certified coach</span>
         </div>
       </div>
     </div>
@@ -384,7 +450,87 @@
           <div class="who"><div class="avatar">D</div><div><b>Dominika</b><small>Client · translated from Slovak</small></div></div>
         </article>
       </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="block tint" id="pricing">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Pricing</span>
+        <h2>Start with a clear first step</h2>
+        <p>Three ways to work with me, all built around your real schedule. No pressure, no quote first — book a free call and we'll find the level that fits.</p>
       </div>
+      <div class="services">
+        <div class="service reveal">
+          <div class="num">01</div>
+          <h3>Foundation</h3>
+          <p>12-week kickstart with weekly check-ins, a personalized plan, and the basics done right.</p>
+          <div class="price" style="margin-top:14px;"><strong>Free</strong> <small style="color:var(--muted);font-size:14px;">intro call</small></div>
+        </div>
+        <div class="service reveal">
+          <div class="num">02</div>
+          <h3>Transformation</h3>
+          <p>Our most popular program. Bi-weekly calls, ongoing adjustments, and accountability that keeps you moving.</p>
+          <div class="price" style="margin-top:14px;"><strong>From $199/month</strong> <small style="color:var(--muted);font-size:14px;">billed monthly · 3- and 6-month options available</small></div>
+        </div>
+        <div class="service reveal">
+          <div class="num">03</div>
+          <h3>Maintenance</h3>
+          <p>For graduates who want a steady hand on the wheel — monthly check-ins to protect the results you earned.</p>
+          <div class="price" style="margin-top:14px;"><strong>$99/month</strong> <small style="color:var(--muted);font-size:14px;">billed monthly</small></div>
+        </div>
+      </div>
+      <p class="compare-note" style="margin-top:22px;">Lowest-cost objections answered: <a href="#faq">see the FAQ</a>.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2>Questions this audience actually asks</h2>
+      </div>
+      <div class="faq-grid" style="display:grid; grid-template-columns: repeat(2, 1fr); gap: 18px;">
+        <div class="faq-card" style="background:var(--cream); border:1px solid var(--line); border-radius:var(--radius); padding:20px; display:flex; gap:12px; align-items:flex-start;">
+          <b style="color:var(--forest); font-family:var(--serif);">Why should I pay for coaching?</b>
+          <p style="margin:6px 0 0; color:var(--muted); font-size:15px;">Serial diet failure is the norm for this buyer. Coaching replaces a string of failed attempts with a plan built around your real life — and, crucially, with someone who holds you accountable.</p>
+        </div>
+        <div class="faq-card" style="background:var(--cream); border:1px solid var(--line); border-radius:var(--radius); padding:20px; display:flex; gap:12px; align-items:flex-start;">
+          <b style="color:var(--forest); font-family:var(--serif);">How much is coaching?</b>
+          <p style="margin:6px 0 0; color:var(--muted); font-size:15px;">The free intro call is free. Transformation starts at $199/month (3- and 6-month plans available); Maintenance is $99/month. No hidden fees — everything's on one easy quote.</p>
+        </div>
+        <div class="faq-card" style="background:var(--cream); border:1px solid var(--line); border-radius:var(--radius); padding:20px; display:flex; gap:12px; align-items:flex-start;">
+          <b style="color:var(--forest); font-family:var(--serif);">Do I need to live in the gym?</b>
+          <p style="margin:6px 0 0; color:var(--muted); font-size:15px;">No. The whole point is a plan that fits your actual week — client dinners, deadlines, and all — not a workout log you can't keep up.</p>
+        </div>
+        <div class="faq-card" style="background:var(--cream); border:1px solid var(--line); border-radius:var(--radius); padding:20px; display:flex; gap:12px; align-items:flex-start;">
+          <b style="color:var(--forest); font-family:var(--serif);">What if I don't reach my goal?</b>
+          <p style="margin:6px 0 0; color:var(--muted); font-size:15px;">Your first call is free with zero pressure. If you'd like to proceed and we can't make progress, you stop and we discuss next steps — no hard sell, ever.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST + SAFEGUARDS -->
+  <section class="block tint" id="trust">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Trust</span>
+        <h2>Why FitXMatt, and what's safe about working with me</h2>
+      </div>
+      <div class="trust-grid" style="display:grid; grid-template-columns: repeat(2, 1fr); gap: 22px;">
+        <div class="trust-card" style="background:var(--cream); border:1px solid var(--line); border-radius:var(--radius); padding:22px;">
+          <b style="color:var(--forest); font-family:var(--serif);">About Matúš</b>
+          <p style="margin:8px 0 0; color:var(--muted); font-size:15px;">I'm Matúš — a certified nutrition coach who built this practice for my own schedule: IT hours, dinners out, and deadlines. No extreme diets.</p>
+        </div>
+        <div class="trust-card" style="background:var(--cream); border:1px solid var(--line); border-radius:var(--radius); padding:22px;">
+          <b style="color:var(--forest); font-family:var(--serif);">What's safe about it</b>
+          <p style="margin:8px 0 0; color:var(--muted); font-size:15px;">No payment before your first call. You're never pressured. Your data is handled per GDPR, and you can pause or cancel with notice — no hidden terms.</p>
+        </div>
+      </div>
+      <p style="margin-top:20px; font-size:13px; color:var(--muted); text-align:center;">Coached in Slovakia · clients worldwide.</p>
     </div>
   </section>
 
