@@ -4,18 +4,15 @@ Nutrition coaching for busy IT professionals. Real food, real habits, results th
 Created: 2026-11-14 · coached in Slovakia, clients worldwide
 
 ## Pages
-- https://fitxmatt.com/ — homepage (hero, About, Coaching, Results, Contact)
-- https://fitxmatt.com/about — about Matúš
-- https://fitxmatt.com/coaching — Foundation / Transformation / Maintenance
-- https://fitxmatt.com/results — five named client stories
-- https://fitxmatt.com/pricing — prices and commitments
-- https://fitxmatt.com/contact — book a free intro call
+- https://fitxmatt.com/ — homepage (hero, About, Coaching, Results, FAQ, Trust, Contact)
+- https://fitxmatt.com/pricing — prices, inclusions, cancellation/refund terms
 - /blog/* — short posts (see below)
 
-## Pricing (as of 2026-11-14)
-- Foundation — 12-week kickstart, weekly check-ins — free intro call
-- Transformation — bi-weekly calls + accountability, 3- and 6-month plans — from €199/month
-- Maintenance — monthly check-ins for graduates — €99/month
+## Pricing (as of 2026-12-26, all EUR)
+- Transformation (12-week flagship) — €199/month; €597 for 3 months, €1,194 for 6. Minimum term 12 weeks, then month to month.
+- Maintenance — €99/month, month to month, cancel with 7 days' notice.
+- Free 20-minute intro call before any payment. Refund: ask within 14 days of paying for a month that's still running.
+- All prices in EUR (approx. 1.08 USD / 0.85 GBP per EUR at time of writing; card/PayPal conversion may apply).
 
 ## Contact
 - Email: kovokilla@gmail.com

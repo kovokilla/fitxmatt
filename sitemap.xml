@@ -1,47 +1,22 @@
-Sitemap for FitXMatt (nutrition coaching)
-https://fitxmatt.com/
-
-Last updated: 2026-11-14
-
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://fitxmatt.com/</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://fitxmatt.com/about</loc>
-    <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://fitxmatt.com/coaching</loc>
-    <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://fitxmatt.com/results</loc>
-    <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
     <loc>https://fitxmatt.com/pricing</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://fitxmatt.com/blog/my-first-coaching-client</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://fitxmatt.com/blog/you-dont-need-a-diet</loc>
-    <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://fitxmatt.com/contact</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
   </url>
 </urlset>
