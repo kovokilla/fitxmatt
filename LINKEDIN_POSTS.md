@@ -1392,3 +1392,6 @@ So I build mine around the days you'll miss — the week you travel, the one whe
 
 What happens in week two for you: a normal day that knocks it off, or something specific like travel, late nights, or a team event?
 
+# NOTE — posts 79–83 are the "week two" cluster. Use them together:
+# post 82 (I'm not a fitness influencer) / 83 (week two) are conversion posts,
+# not reach posts. Keep 81 or 82 as a warm follow-up 2–3 days after 83.
