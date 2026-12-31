@@ -114,7 +114,6 @@ Comment PLAN if you want the approach built for an IT schedule, not against it.
 
 #FatLoss #NutritionCoaching #ITLife
 
-
 ==================================================================
 SLOVAK BANK (preklad pre slovenských klientov)
 ==================================================================
@@ -428,6 +427,17 @@ mentálnou záťažou. Ty sa ukážeš, nasleduješ plán, ja ho upravujem. Tvoj
 Ak chceš zdravie vybavené — nie študované — napíš "VYBAVENÉ" a pošlem ti DM, ako to funguje.
 
 #NutritionCoaching #BusyProfessionals #FatLoss
+
+--- PRÍSPEVOK 13: Druhý týždeň / kde sa všetko rozpadá (#17, #18) ---
+Takmer každý, koho kúrigujem, ukončí to na tom istom mieste: druhý týždeň.
+
+V prvom máš motiváciu. V druhom si späť na stretnutiach, gym sa zrušil a plán začne pôsobiť ako dlh.
+
+Nie je to vôle. Väčšina plánov je postavená na prvý týždeň a nikdy neprežije utorok.
+
+Preto ich konstruujem okolo dní, čo zahyne — týždeň, na ktorý cestuješ, taký, kde zaberie večeru prácou. Ako predpoklad, nie ako zlyhanie.
+
+Čo sa pri tebe stane v druhom týždni — bežný deň, ktorý to vypadne, ale niečo konkrétne: cesta, neskorejšie večere, tímska porada po konferencii?
 
 --- POST 13: Daily Life (DAILY LIFE & RELATABILITY) ---
 Lunch at my desk. Again.
@@ -1370,4 +1380,15 @@ If you want inspiration content, there are better accounts to follow.
 If you want a system that actually works for your career, your schedule, and your life — that's exactly what I build.
 
 👉 See the real results: https://lnkd.in/eu5djaTU
+
+--- POST 83: Week Two (THE COLLAPSE POINT) ---
+Almost everyone I coach quits in the same place: week two.
+
+Week one you're motivated. Week two you're back on calls, the gym got cancelled, and the plan starts to feel like debt.
+
+That's not willpower. Most plans are built for week one and never survive a Tuesday.
+
+So I build mine around the days you'll miss — the week you travel, the one where work eats the evening. As the default, not as a failure.
+
+What happens in week two for you: a normal day that knocks it off, or something specific like travel, late nights, or a team event?
 
